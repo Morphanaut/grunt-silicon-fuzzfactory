@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "FuzzFactory_bypass")(type "KiCad")(uri "${KIPRJMOD}/FuzzFactory_bypass.kicad_sym")(options "")(descr "Bypass board symbols"))
+)

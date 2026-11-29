@@ -1,0 +1,466 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "0420f232-81fd-485a-b043-58fd0d7a5edf") (paper "A4")
+(title_block (title "Fuzz Factory - true bypass") (date "2026-11-20") (rev "1.1"))
+(lib_symbols
+(symbol "FuzzFactory_bypass:3PDT_Footswitch" (pin_names (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+(property "Reference" "SW" (at 0 17.78 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "3PDT" (at 0 -17.78 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:3PDT_Footswitch_Lugs" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "3PDT footswitch as three SPDT poles A/B/C: row 2 = common, row 1 = effect throw, row 3 = bypass throw" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "3PDT_Footswitch_0_1" (rectangle (start -5.08 15.24) (end 5.08 -15.24) (stroke (width 0.254) (type default)) (fill (type background))) (polyline (pts (xy -5.08 10.16) (xy -3.81 10.16)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -3.81 10.16) (xy 3.81 12.7)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 12.7) (xy 5.08 12.7)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 7.62) (xy 5.08 7.62)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -5.08 0) (xy -3.81 0)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -3.81 0) (xy 3.81 2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 2.54) (xy 5.08 2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 -2.54) (xy 5.08 -2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -5.08 -10.16) (xy -3.81 -10.16)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -3.81 -10.16) (xy 3.81 -7.62)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 -7.62) (xy 5.08 -7.62)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 3.81 -12.7) (xy 5.08 -12.7)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 10.16) (xy -1.27 -10.16)) (stroke (width 0.1524) (type dash)) (fill (type none))))
+(symbol "3PDT_Footswitch_1_1" (pin passive line (at -7.62 10.16 0) (length 2.54) (name "A2" (effects (font (size 1.27 1.27)))) (number "A2" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 12.7 180) (length 2.54) (name "A1" (effects (font (size 1.27 1.27)))) (number "A1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 7.62 180) (length 2.54) (name "A3" (effects (font (size 1.27 1.27)))) (number "A3" (effects (font (size 1.27 1.27))))) (pin passive line (at -7.62 0 0) (length 2.54) (name "B2" (effects (font (size 1.27 1.27)))) (number "B2" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 2.54 180) (length 2.54) (name "B1" (effects (font (size 1.27 1.27)))) (number "B1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "B3" (effects (font (size 1.27 1.27)))) (number "B3" (effects (font (size 1.27 1.27))))) (pin passive line (at -7.62 -10.16 0) (length 2.54) (name "C2" (effects (font (size 1.27 1.27)))) (number "C2" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -7.62 180) (length 2.54) (name "C1" (effects (font (size 1.27 1.27)))) (number "C1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -12.7 180) (length 2.54) (name "C3" (effects (font (size 1.27 1.27)))) (number "C3" (effects (font (size 1.27 1.27))))))
+(embedded_fonts no))
+(symbol "Connector_Generic:Conn_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+)
+(wire (pts (xy 132.08 91.44) (xy 127 91.44)) (stroke (width 0) (type default)) (uuid "19aae81f-c60f-4427-8d4c-352850e6117b"))
+(wire (pts (xy 147.32 88.9) (xy 152.4 88.9)) (stroke (width 0) (type default)) (uuid "e6ff61b2-2811-4488-8775-ca74353ec54f"))
+(wire (pts (xy 147.32 93.98) (xy 152.4 93.98)) (stroke (width 0) (type default)) (uuid "167280b4-a0a2-4824-8033-c6fe4f7da3a1"))
+(wire (pts (xy 132.08 101.6) (xy 127 101.6)) (stroke (width 0) (type default)) (uuid "823cd801-0879-4942-af28-7b45d23726ae"))
+(wire (pts (xy 147.32 99.06) (xy 152.4 99.06)) (stroke (width 0) (type default)) (uuid "aebfcbbc-af4a-4d57-a10a-a4c1552b17d8"))
+(wire (pts (xy 147.32 104.14) (xy 152.4 104.14)) (stroke (width 0) (type default)) (uuid "dcce6715-76fe-4f1e-ae8c-8a6fd4862ca6"))
+(wire (pts (xy 132.08 111.76) (xy 127 111.76)) (stroke (width 0) (type default)) (uuid "2812259b-1030-4909-ba5f-d1e36ff7a647"))
+(wire (pts (xy 147.32 109.22) (xy 152.4 109.22)) (stroke (width 0) (type default)) (uuid "1be9e99e-e1d7-44bf-8b1d-a79fa7453a88"))
+(wire (pts (xy 147.32 114.3) (xy 152.4 114.3)) (stroke (width 0) (type default)) (uuid "7b6a343c-ee2f-4e95-a678-7403f6b18804"))
+(wire (pts (xy 57.15 101.6) (xy 52.07 101.6)) (stroke (width 0) (type default)) (uuid "5daa5581-655c-4188-8224-3f6967b231ed"))
+(wire (pts (xy 64.77 101.6) (xy 69.85 101.6)) (stroke (width 0) (type default)) (uuid "5aa2b99d-5ba0-48bc-9183-3760857bfaf9"))
+(wire (pts (xy 223.52 63.5) (xy 218.44 63.5)) (stroke (width 0) (type default)) (uuid "2751ef84-8248-4faf-a6e8-324f5b26c2d9"))
+(wire (pts (xy 223.52 73.66) (xy 218.44 73.66)) (stroke (width 0) (type default)) (uuid "77abcb99-672b-4367-a8c3-bc76d1f0c4b0"))
+(wire (pts (xy 223.52 83.82) (xy 218.44 83.82)) (stroke (width 0) (type default)) (uuid "c6d30c86-be04-4cf6-bbfd-4e6b1bdba6f6"))
+(wire (pts (xy 223.52 93.98) (xy 218.44 93.98)) (stroke (width 0) (type default)) (uuid "5b68383c-5139-446e-83f2-4f6922b3acd4"))
+(wire (pts (xy 223.52 104.14) (xy 218.44 104.14)) (stroke (width 0) (type default)) (uuid "dda5a4dd-8a41-43cd-b90f-0bda480700a5"))
+(wire (pts (xy 223.52 114.3) (xy 218.44 114.3)) (stroke (width 0) (type default)) (uuid "701136fd-2919-4ba7-93cc-4d57a614109f"))
+(wire (pts (xy 223.52 124.46) (xy 218.44 124.46)) (stroke (width 0) (type default)) (uuid "8e8a81f2-6065-49ba-8218-c01d33bbb85e"))
+(wire (pts (xy 223.52 134.62) (xy 218.44 134.62)) (stroke (width 0) (type default)) (uuid "1005fd88-7655-4401-9f8f-7048f41d9a00"))
+(label "JACK_IN" (at 127 91.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "26e75980-35ad-4a47-8388-1b78d0826fdf"))
+(label "FX_IN" (at 152.4 88.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c80a2b00-69aa-49df-a9b2-5ee6a95aba25"))
+(label "BYP" (at 152.4 93.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4825afa9-2f66-48b2-85a8-226abcd9ae65"))
+(label "JACK_OUT" (at 127 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b7b8446c-4834-4d71-a046-8a0afa45be29"))
+(label "FX_OUT" (at 152.4 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4ff75011-8967-4501-9c19-6e58b58864e5"))
+(label "BYP" (at 152.4 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "62565dc7-63e0-4c90-97ea-b0873be6b755"))
+(label "GND" (at 127 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2e3419b6-d35a-4154-a839-a9023461ada4"))
+(label "LED_SW" (at 152.4 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b0c8ac86-4982-49b9-ad9e-bde6f2cf9767"))
+(label "FX_IN" (at 152.4 114.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f74845ab-2337-4596-ba41-3ddc1bac96d1"))
+(label "LED_K" (at 52.07 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8b4d419c-2c54-45ae-beba-f11137c14436"))
+(label "LED_A" (at 69.85 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "144db957-ffe4-4f61-b65d-bb4f6eec54e2"))
+(label "LED_A" (at 218.44 63.5 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4fe2a57f-5f9a-4400-98e3-dd2b2d5f1b02"))
+(label "LED_K" (at 218.44 73.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9dce0619-7d2a-4180-8ede-20c8f8afed72"))
+(label "LED_SW" (at 218.44 83.82 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e4a9a0a4-920b-4362-ba23-8aecca029f0f"))
+(label "GND" (at 218.44 93.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c83799c6-7510-4c6a-80d3-5b8355f1f294"))
+(label "FX_IN" (at 218.44 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1342a589-b97d-4e71-9a80-f0059a748a5e"))
+(label "FX_OUT" (at 218.44 114.3 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d0791bc6-cb3b-430c-8f9f-28e61f7c5245"))
+(label "JACK_IN" (at 218.44 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b563d601-2648-4ef1-b9b5-043a408a5ec0"))
+(label "JACK_OUT" (at 218.44 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "904e573a-1be6-413c-8d3c-5b57fb69f5d6"))
+(text "3PDT true bypass: row 2 = common, row 1 = effect ON, row 3 = BYPASS" (exclude_from_sim no) (at 100 40 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9c100724-3d9d-408e-a979-9a024627518b"))
+(text "D1 sits in the panel LED holder; R8 is on the main board" (exclude_from_sim no) (at 40 90 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "313fa033-522a-46fd-acad-0ff08c6813e9"))
+(symbol (lib_id "FuzzFactory_bypass:3PDT_Footswitch") (at 139.7 101.6 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "aab3656e-2d3a-4973-9809-5bf5338623dd")
+(property "Reference" "SW1" (at 139.7 82.55 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "3PDT" (at 139.7 120.65 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:3PDT_Footswitch_Lugs" (at 139.7 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 139.7 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 139.7 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "A1" (uuid "70d4adea-d927-40c7-b4af-bc6b4f0e2443")) (pin "A2" (uuid "42d64a4b-317c-431d-a653-b4174b69a038")) (pin "A3" (uuid "40d5acdf-3602-4631-bffd-8d485a49bfca")) (pin "B1" (uuid "ffb667b9-3e07-4e63-8e61-bdda1dd64907")) (pin "B2" (uuid "51bbf3d6-3549-466d-a7d6-7f99776b936e")) (pin "B3" (uuid "590666bb-226a-400b-b436-584a26e5502a")) (pin "C1" (uuid "b696a406-a6d7-4ea4-a84c-57503b87d112")) (pin "C2" (uuid "72030f30-53e5-4892-afc5-135b6824c88c")) (pin "C3" (uuid "50526adc-2982-40eb-a371-639cbbd6a111"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "SW1") (unit 1)))))
+(symbol (lib_id "Device:LED") (at 60.96 101.6 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "80a941d3-1eac-4bad-b24f-ce41948c7f2a")
+(property "Reference" "D1" (at 60.96 96.52 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "LED" (at 60.96 106.68 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:LED_D5.0mm_ClearSilk" (at 60.96 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 60.96 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 60.96 101.6 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "2c922000-c9da-419f-b47a-29ff98a89d1f")) (pin "2" (uuid "03e2d3f1-9a7a-4035-b824-375773242304"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "D1") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 63.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "bf4352c2-2c63-4008-818f-9fde5655225e")
+(property "Reference" "J1" (at 236.6 60.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "LED_A" (at 236.6 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 63.5 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 63.5 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 63.5 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "c3e297fe-db64-4dfc-8e03-923928a24494"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J1") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3851f101-048f-4e50-90de-700cac8d1640")
+(property "Reference" "J2" (at 236.6 71.12 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "LED_K" (at 236.6 76.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 73.66 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "5cf246d6-4383-4f48-a43f-1c8281c0ba80"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J2") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "20cb38c3-8c4c-47d6-8fd7-ac91f2336e72")
+(property "Reference" "J3" (at 236.6 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "LED_SW" (at 236.6 86.36 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 83.82 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 83.82 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 83.82 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "48daa4a4-9329-4037-9883-e8cdca76b593"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J3") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 93.98 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a6671a36-f38d-4bbd-9b7f-8a6320995ff6")
+(property "Reference" "J4" (at 236.6 91.44 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 236.6 96.52 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 93.98 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 93.98 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 93.98 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "4499f098-c7a2-48e2-84f6-de7d0fd3c68b"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J4") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 104.14 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e3f3c105-22b9-4d9d-9747-30b817aee099")
+(property "Reference" "J5" (at 236.6 101.6 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "FX_IN" (at 236.6 106.68 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 104.14 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 104.14 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 104.14 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "db50aa38-d4b3-46e1-a3b8-d58f348a2860"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J5") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 114.3 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c9a2fb03-5562-4de5-b9d6-0485d741853d")
+(property "Reference" "J6" (at 236.6 111.76 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "FX_OUT" (at 236.6 116.84 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 114.3 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 114.3 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 114.3 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "b38553ac-5508-4554-b234-86177b45b4b3"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J6") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 124.46 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "07030c4b-e855-4f48-ae88-a93ca8522e7a")
+(property "Reference" "J7" (at 236.6 121.92 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "JACK_IN" (at 236.6 127 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 124.46 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 124.46 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 124.46 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "92a860eb-a9d2-410d-8c5a-b8b52a8e6bb2"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J7") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 134.62 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "fcb20387-52d4-4e91-bb24-9b604e40a495")
+(property "Reference" "J8" (at 236.6 132.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "JACK_OUT" (at 236.6 137.16 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "FuzzFactory:WirePad_1x01_P2.54mm" (at 228.6 134.62 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 228.6 134.62 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "" (at 228.6 134.62 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "b9b868ae-f7b4-48f2-955e-f9485ed279f1"))
+(instances (project "FuzzFactory_bypass_v1.1" (path "/0420f232-81fd-485a-b043-58fd0d7a5edf" (reference "J8") (unit 1)))))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no)
+)

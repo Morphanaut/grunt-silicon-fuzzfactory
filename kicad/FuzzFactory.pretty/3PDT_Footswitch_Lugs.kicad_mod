@@ -1,0 +1,204 @@
+(footprint "3PDT_Footswitch_Lugs"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3PDT footswitch solder lugs, 9 slot pads 3.8x2.4 / slot 2.8x1.4 (uniform 0.5 mm ring), 5.3 mm column pitch, 4.8 mm row pitch. Columns A/B/C = poles (A at +X), row 2 = common, row 1 = effect throw, row 3 = bypass throw")
+	(tags "3PDT footswitch")
+	(property "Reference" "REF**"
+		(at 0 -9.5 0)
+		(layer "F.SilkS")
+		(uuid "839b244d-bb48-4583-aa5a-1e1444538dfb")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "3PDT"
+		(at 0 9.5 0)
+		(layer "F.Fab")
+		(uuid "b490c4d5-064a-4512-b7d0-f7149c6870d9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64f36fa6-b334-4be5-8f99-696c175098f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc16b4e6-3ac7-4d93-8df7-94dc5cee1c44")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.5 -7.5)
+		(end 7.5 7.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "add291db-22ec-45df-8d68-2160f159a531")
+	)
+	(fp_rect
+		(start -8 -8)
+		(end 8 8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4acf9135-b04a-43eb-84cc-33918b174761")
+	)
+	(fp_text user "COM"
+		(at -8.2 0 90)
+		(layer "F.SilkS")
+		(uuid "3c338f17-43a5-4fbf-ac33-190d78b8f96c")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "C"
+		(at -5.3 2.4 0)
+		(layer "F.SilkS")
+		(uuid "c5ecf067-d6d4-4cc2-8f70-0f9fd57d7aa1")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3PDT"
+		(at 0 -6.85 0)
+		(layer "F.SilkS")
+		(uuid "21d7bbfd-8694-4a97-ba0a-1c4d1ca5ab78")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "B"
+		(at 0 2.4 0)
+		(layer "F.SilkS")
+		(uuid "a720a3d7-ff09-4498-85ac-5d3243c6e456")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "A"
+		(at 5.3 2.4 0)
+		(layer "F.SilkS")
+		(uuid "bcae16d5-1186-4bd4-b91d-2b7993bf3bf4")
+		(effects
+			(font
+				(size 0.8 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A1" thru_hole oval
+		(at 5.3 -4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3b70f30b-a2f6-4dc6-9de6-aa3ef7944d44")
+	)
+	(pad "A2" thru_hole oval
+		(at 5.3 0)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b4256f7e-98ec-48d2-bb55-04f88b986b6c")
+	)
+	(pad "A3" thru_hole oval
+		(at 5.3 4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cd7fa7b0-88a0-4d80-ac60-0c80d61c5f72")
+	)
+	(pad "B1" thru_hole oval
+		(at 0 -4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9262c8d3-9a82-42c7-8a20-6ded1a622029")
+	)
+	(pad "B2" thru_hole oval
+		(at 0 0)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "22b4c0ec-7f4f-46d0-90ad-0c5128dd104b")
+	)
+	(pad "B3" thru_hole oval
+		(at 0 4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "16086ce1-663f-4620-ade9-f528defd1100")
+	)
+	(pad "C1" thru_hole oval
+		(at -5.3 -4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bcb51514-c825-4cd9-938e-31b9fa8ce8b1")
+	)
+	(pad "C2" thru_hole oval
+		(at -5.3 0)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ff6932b3-358a-42df-a979-ad672125324d")
+	)
+	(pad "C3" thru_hole oval
+		(at -5.3 4.8)
+		(size 3.8 2.4)
+		(drill oval 2.8 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a114045-5bba-4662-baf9-38498af02450")
+	)
+	(embedded_fonts no)
+)
